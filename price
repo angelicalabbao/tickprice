@@ -1,0 +1,27 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Movie Ticket</title>
+</head>
+<body>
+    <h2>Movie Ticket Price</h2>
+
+    <script>
+        let age = Number(prompt("Enter your age:"));
+
+        if (age <= 0) {
+            alert("Invalid Age");
+        }
+        else if (age <= 12) {
+            alert("Ticket Price: ₱100");
+        }
+        else if (age <= 59) {
+            alert("Ticket Price: ₱200");
+        }
+        else {
+            alert("Ticket Price: ₱150");
+        }
+    </script>
+</body>
+</html>
